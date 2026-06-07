@@ -200,11 +200,10 @@ export default function IlanDetayPage({ params }) {
             </div>
 
             {/* actions */}
-            <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
-              <button className="btn-primary" onClick={()=>setShowMsg(true)}>💬 Mesaj gönder</button>
-              <button className="btn-secondary" onClick={()=>setShowOffer(true)}>🤝 Teklif ver</button>
-            </div>
-
+<div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+  <button className="btn-primary" onClick={()=>setShowMsg(true)}>💬 Mesaj gönder</button>
+  <button className="btn-secondary" onClick={()=>setShowOffer(true)}>🤝 Teklif ver</button>
+</div>
             {/* safety note */}
             <div style={{ marginTop:18, padding:"12px 14px", background:"var(--acc-lt)", borderRadius:10, border:"1px solid #9FE1CB" }}>
               <p style={{ fontSize:12, color:"var(--acc-dk)", lineHeight:1.6, margin:0 }}>
